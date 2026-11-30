@@ -89,6 +89,8 @@ def build_parser() -> argparse.ArgumentParser:
         "--config", type=Path, default=Path("configs") / "experiments" / "das_statement.json",
     )
     das_parser.add_argument("--output-dir", type=Path)
+    replication = subparsers.add_parser("cross-validity", help="staged frozen wav2vec 2.0 statement-validity replication")
+    replication.add_argument("phase", choices=("extract", "fit", "evaluate", "verify"))
     return parser
 
 
@@ -154,6 +156,15 @@ def main(argv: list[str] | None = None) -> int:
         from .analysis.das_experiment import run_das
 
         run_das(args.phase, args.config, args.output_dir)
+    elif args.command == "cross-validity":
+        if args.phase == "extract":
+            from .models.w2v2 import extract
+
+            extract()
+        else:
+            from .analysis.cross_encoder import main as run_cross
+
+            run_cross([args.phase])
     return 0
 
 

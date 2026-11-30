@@ -215,8 +215,8 @@ class ValidityRunner:
         self.config, self.inputs, self.source, self.output_dir = config, inputs, source, output_dir
         self.indices = source["indices"]
         self.features = np.load(
-            inputs.cache / f"layer_{config['layer']:02d}.npy", allow_pickle=False
-        ).astype(np.float64)
+            inputs.cache / f"layer_{config['layer']:02d}.npy", mmap_mode="r", allow_pickle=False
+        )
         self.models: dict[tuple[str, str, str], Pipeline] = {}
         self.majority_labels: dict[str, str] = {}
         self.model_rows: list[dict[str, Any]] = []
@@ -232,11 +232,14 @@ class ValidityRunner:
     def ids(self, role: str) -> list[str]:
         return [self.inputs.rows[index].utterance_id for index in self.indices[role]]
 
+    def role_features(self, role: str) -> np.ndarray:
+        return np.asarray(self.features[self.indices[role]], dtype=np.float64)
+
     def fit_all(self) -> None:
         if self.models:
             raise RuntimeError("validity models must be fitted only once")
         self.phase_times["A_fitting_started_utc"] = datetime.now(timezone.utc).isoformat()
-        self.arms = fit_representation_arms(self.features[self.indices["A"]], self.labels("A", "statement"), self.config)
+        self.arms = fit_representation_arms(self.role_features("A"), self.labels("A", "statement"), self.config)
         self.preprocessing_hash = parameters_hash(self.arms.parameters())
         np.savez_compressed(self.output_dir / "representation_parameters.npz", **self.arms.parameters())
         transform_rows = []
@@ -252,7 +255,7 @@ class ValidityRunner:
             })
         write_csv(transform_rows, self.output_dir / "transform_diagnostics.csv")
         self.phase_times["A_fitting_completed_utc"] = datetime.now(timezone.utc).isoformat()
-        features_B = self.arms.transform(self.features[self.indices["B"]])
+        features_B = self.arms.transform(self.role_features("B"))
         groups_B = np.array([cell_id(self.inputs.rows[index]) for index in self.indices["B"]])
         for attribute in self.config["attributes"]:
             labels, counts = np.unique(self.labels("B", attribute), return_counts=True)
@@ -314,7 +317,7 @@ class ValidityRunner:
             raise RuntimeError("C may be evaluated once, only after all models are frozen")
         self.phase_times["C_evaluation_started_utc"] = datetime.now(timezone.utc).isoformat()
         print(f"V1 all {len(self.models)} models frozen; evaluating C.", flush=True)
-        features_C = self.arms.transform(self.features[self.indices["C"]])
+        features_C = self.arms.transform(self.role_features("C"))
         speakers = np.array([self.inputs.rows[index].speaker_id for index in self.indices["C"]])
         clusters, counts = cluster_bootstrap_counts(speakers, self.config["bootstrap"])
         np.savez_compressed(self.output_dir / "bootstrap_clusters.npz", speakers=clusters, counts=counts)
