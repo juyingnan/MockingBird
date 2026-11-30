@@ -9,6 +9,35 @@ Raw manifests and encoder caches remain in ignored `artifacts/`. Versioned
 | [m4-wavlm-ravdess-20260930](results/m4-wavlm-ravdess-20260930/summary.md) | 2026-09-30 | M4A statement diagnostics; later stages gated | `6d2fec6c526d0996b0b22a15236300162d6e9e3f` | 20260930 | Gated stop; causal chain incomplete |
 | [m4-validity-v1-wavlm-ravdess-20260930](results/m4-validity-v1-wavlm-ravdess-20260930/summary.md) | 2026-09-30 | Bounded M4 validity repair only | `db0a29638d9e7b2def50a9acd5b5431e29c82540` | 20260930 | Complete; FAIL_RESIDUAL_DECODABILITY |
 | [das-statement-wavlm-ravdess-20261008](results/das-statement-wavlm-ravdess-20261008/summary.md) | 2026-10-09 | Exploratory post-freeze DAS validity only | `f3e4b22d36dd8f4974610b5d851059b2855f2032` | 20261008 / 20261009 | Complete; FAIL_RESIDUAL_DECODABILITY; published upstream |
+| [w2v2-statement-validity-ravdess-20261130](results/w2v2-statement-validity-ravdess-20261130/summary.md) | 2026-11-30 | Cross-encoder validity only | `026def6ea5b884cfd7af721850ae138993ee9cee` | 20260930 | Complete; primary nonlinear lower bound exceeds .55; no reliance experiment |
+
+## wav2vec 2.0 Base cross-encoder validation
+
+- Protocol/A-fold commit `659028b`; encoder implementation `0f4e4c8`;
+  complete A/B freeze `7ecfd31`. One final evaluation block for the
+  48 models at states 5 and 8. The only A-selected layer was 8.
+- [All statement scores and bounds](results/w2v2-statement-validity-ravdess-20261130/target_validity.csv),
+  [paired encoder differences](results/w2v2-statement-validity-ravdess-20261130/paired_encoder_differences.csv),
+  [preservation](results/w2v2-statement-validity-ravdess-20261130/collateral.csv),
+  [verification](results/w2v2-statement-validity-ravdess-20261130/verification.json).
+- One CPU pass (686 s, two intra-op threads); all 211 backbone tensors
+  checked against the pinned weights. Selection and fitting took 33 s;
+  final prediction and original bootstrap computation took 3.75 s.
+- Use the dedicated environment (`requirements-w2v2.txt` and editable
+  `research2027` package). For reproduction, stage the three pinned
+  Hugging Face files in `artifacts\w2v2_inputs\checkpoint`, and the
+  official RAVDESS archive under `artifacts\w2v2_inputs\release` with
+  its 1,440 WAV members under `release\wav` by basename. License,
+  IDs and checksums are specified in the [protocol](W2V2_VALIDITY_PROTOCOL.md)
+  and [configuration](configs/experiments/w2v2_validity.json).
+  Inputs, embeddings and private fitted objects are not redistributed.
+- Staged entry point: `python -m mockingbird2027 cross-validity`
+  with phases `extract`, `fit`, `evaluate`, `verify`. The historical
+  extraction used the same `models.w2v2` entry directly. A clean
+  scientific source commit is required before fitting; commit all
+  candidate/model hashes before `evaluate`. On this completed run,
+  **use `verify`, not `evaluate`**. Verification uses saved predictions;
+  it does not refit or score the encoder again.
 
 ## m3-wavlm-ravdess-20260930
 

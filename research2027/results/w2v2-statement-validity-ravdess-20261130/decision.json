@@ -1,0 +1,257 @@
+{
+  "5": {
+    "leace": {
+      "clear_primary_residual": null,
+      "collateral": [
+        {
+          "after_arm": "leace",
+          "before_arm": "original",
+          "delta_macro_f1": {
+            "emotion": -0.005918857756598173,
+            "gender": 0.0,
+            "intensity": 0.0028588835698959425,
+            "speaker": 0.0020155677433141284,
+            "statement": -0.36423414007076227
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        }
+      ],
+      "compression_only_screen": null,
+      "decision": "FAIL_RESIDUAL_DECODABILITY",
+      "incremental_reference": "original",
+      "nonlinear_veto": false,
+      "primary_lower_f1": null,
+      "probe_checks": {
+        "linear": {
+          "accuracy": 0.6305555555555555,
+          "accuracy_upper_95": 0.6774193548387096,
+          "drop_pass": true,
+          "macro_f1": 0.6302103043736822,
+          "macro_f1_upper_95": 0.6767597015514586,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.36423414007076227
+        },
+        "rbf_svm": {
+          "accuracy": 0.7777777777777778,
+          "accuracy_upper_95": 0.8172043010752689,
+          "drop_pass": true,
+          "macro_f1": 0.7776061776061776,
+          "macro_f1_upper_95": 0.8170021105304045,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.2085022538042025
+        }
+      }
+    },
+    "pca64_leace": {
+      "clear_primary_residual": true,
+      "collateral": [
+        {
+          "after_arm": "pca64",
+          "before_arm": "original",
+          "delta_macro_f1": {
+            "emotion": -0.05650313460122952,
+            "gender": 0.0,
+            "intensity": -0.02176280954426968,
+            "speaker": 0.01916487175406434,
+            "statement": 0.0
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        },
+        {
+          "after_arm": "pca64_leace",
+          "before_arm": "pca64",
+          "delta_macro_f1": {
+            "emotion": -0.0018967415941009147,
+            "gender": 0.002777799211413634,
+            "intensity": 8.672634556594616e-05,
+            "speaker": 0.0022280467834786544,
+            "statement": -0.42789818159365267
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        },
+        {
+          "after_arm": "pca64_leace",
+          "before_arm": "original",
+          "delta_macro_f1": {
+            "emotion": -0.058399876195330436,
+            "gender": 0.002777799211413634,
+            "intensity": -0.021676083198703733,
+            "speaker": 0.021392918537542993,
+            "statement": -0.42789818159365267
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        }
+      ],
+      "compression_only_screen": false,
+      "decision": "FAIL_RESIDUAL_DECODABILITY",
+      "incremental_reference": "pca64",
+      "nonlinear_veto": false,
+      "primary_lower_f1": {
+        "linear": 0.5142006246822111,
+        "rbf_svm": 0.608328497555224
+      },
+      "probe_checks": {
+        "linear": {
+          "accuracy": 0.5666666666666667,
+          "accuracy_upper_95": 0.6075581395348837,
+          "drop_pass": true,
+          "macro_f1": 0.5665462628507918,
+          "macro_f1_upper_95": 0.6066919191919192,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.42789818159365267
+        },
+        "rbf_svm": {
+          "accuracy": 0.6694444444444444,
+          "accuracy_upper_95": 0.71875,
+          "drop_pass": true,
+          "macro_f1": 0.6694418938417734,
+          "macro_f1_upper_95": 0.7183070671027851,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.3111099101327587
+        }
+      }
+    }
+  },
+  "8": {
+    "leace": {
+      "clear_primary_residual": null,
+      "collateral": [
+        {
+          "after_arm": "leace",
+          "before_arm": "original",
+          "delta_macro_f1": {
+            "emotion": -0.0032626073448541737,
+            "gender": 0.0,
+            "intensity": 0.0,
+            "speaker": -0.011801808396223357,
+            "statement": -0.37585034051397925
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        }
+      ],
+      "compression_only_screen": null,
+      "decision": "FAIL_RESIDUAL_DECODABILITY",
+      "incremental_reference": "original",
+      "nonlinear_veto": false,
+      "primary_lower_f1": null,
+      "probe_checks": {
+        "linear": {
+          "accuracy": 0.6194444444444445,
+          "accuracy_upper_95": 0.6685393258426966,
+          "drop_pass": true,
+          "macro_f1": 0.6185939324574088,
+          "macro_f1_upper_95": 0.6671634122181302,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.37585034051397925
+        },
+        "rbf_svm": {
+          "accuracy": 0.7722222222222223,
+          "accuracy_upper_95": 0.8166666666666667,
+          "drop_pass": true,
+          "macro_f1": 0.7715170278637771,
+          "macro_f1_upper_95": 0.8163915474078566,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.22292724510761097
+        }
+      }
+    },
+    "pca64_leace": {
+      "clear_primary_residual": null,
+      "collateral": [
+        {
+          "after_arm": "pca64",
+          "before_arm": "original",
+          "delta_macro_f1": {
+            "emotion": -0.05977283101790831,
+            "gender": -0.013890925322479486,
+            "intensity": -0.03340959212214045,
+            "speaker": -0.09052657833519073,
+            "statement": 0.0027779278171983224
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        },
+        {
+          "after_arm": "pca64_leace",
+          "before_arm": "pca64",
+          "delta_macro_f1": {
+            "emotion": -0.005040611181236554,
+            "gender": -0.0027794714915747587,
+            "intensity": -0.016125618277314402,
+            "speaker": 0.009145242307324164,
+            "statement": -0.4305555341219197
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        },
+        {
+          "after_arm": "pca64_leace",
+          "before_arm": "original",
+          "delta_macro_f1": {
+            "emotion": -0.06481344219914487,
+            "gender": -0.016670396814054245,
+            "intensity": -0.049535210399454854,
+            "speaker": -0.08138133602786657,
+            "statement": -0.4277776063047214
+          },
+          "large_unrelated_losses": [],
+          "pass": true
+        }
+      ],
+      "compression_only_screen": false,
+      "decision": "FAIL_RESIDUAL_DECODABILITY",
+      "incremental_reference": "pca64",
+      "nonlinear_veto": false,
+      "primary_lower_f1": null,
+      "probe_checks": {
+        "linear": {
+          "accuracy": 0.5666666666666667,
+          "accuracy_upper_95": 0.6123595505617978,
+          "drop_pass": true,
+          "macro_f1": 0.5666666666666667,
+          "macro_f1_upper_95": 0.6119914301232499,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.4305555341219197
+        },
+        "rbf_svm": {
+          "accuracy": 0.675,
+          "accuracy_upper_95": 0.7073863636363636,
+          "drop_pass": true,
+          "macro_f1": 0.6749974922646008,
+          "macro_f1_upper_95": 0.7068873544235313,
+          "original_competent": true,
+          "pca_only_competent": true,
+          "point_pass": false,
+          "precision_pass": false,
+          "target_f1_drop": 0.3138900247128038
+        }
+      }
+    }
+  }
+}

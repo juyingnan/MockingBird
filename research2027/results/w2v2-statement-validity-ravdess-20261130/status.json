@@ -1,5 +1,7 @@
 {
-  "C_access_count": 0,
-  "phase": "fit",
-  "status": "frozen_pending_C"
+  "C_open_blocks": 1,
+  "downstream_experiments_started": false,
+  "phase": "verified",
+  "seconds": 3.75,
+  "status": "complete"
 }

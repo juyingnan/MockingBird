@@ -269,7 +269,19 @@ existing results; no paper edits are authorized by this execution.
 
 ## Cross-encoder statement validity (authorized 2026-11-30)
 
+**Complete; clear residual recovery for the primary nonlinear probe.**
 The [execution protocol](W2V2_VALIDITY_PROTOCOL.md), pinned configuration
-and A-only metadata folds precede all wav2vec inference or fitting.
-No old result is reopened for tuning; the retained WavLM predictions
-provide a paired historical reference, not a fresh test set.
+and A-only metadata folds preceded inference. At the primary layer (5),
+PCA-64 + LEACE left statement macro-F1 0.5665 linear / 0.6694 nonlinear.
+The adjusted lower bounds were 0.5142 / 0.6083: both point estimates
+fail the 0.55 ceiling, but only the nonlinear result clears it with
+the prespecified lower bound. At A-selected layer 8, the corresponding
+point estimates were 0.5667 / 0.6750. All prespecified collateral
+checks passed at both layers; both full-dimensional removals also failed.
+The paired layer-5 nonlinear residual difference (wav2vec minus WavLM)
+was +0.0031, 95% descriptive interval [-0.0544, +0.0601].
+
+The [verified run](results/w2v2-statement-validity-ravdess-20261130/summary.md)
+retains all states, arms, C predictions, actor draws, bounds and
+decisions. 97 experiment tests passed. Every original payload hash
+was verified; no further model/layer search or downstream stage ran.

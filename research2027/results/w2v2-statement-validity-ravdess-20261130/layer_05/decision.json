@@ -1,0 +1,75 @@
+{
+  "claim_boundary": "Conditional decodability evidence for the specified probes on an explored corpus; not zero mutual information, original-M3-head reliance, harmful use, or unseen-speaker replication.",
+  "collateral": [
+    {
+      "after_arm": "pca64",
+      "before_arm": "original",
+      "delta_macro_f1": {
+        "emotion": -0.05650313460122952,
+        "gender": 0.0,
+        "intensity": -0.02176280954426968,
+        "speaker": 0.01916487175406434,
+        "statement": 0.0
+      },
+      "large_unrelated_losses": [],
+      "pass": true
+    },
+    {
+      "after_arm": "pca64_leace",
+      "before_arm": "pca64",
+      "delta_macro_f1": {
+        "emotion": -0.0018967415941009147,
+        "gender": 0.002777799211413634,
+        "intensity": 8.672634556594616e-05,
+        "speaker": 0.0022280467834786544,
+        "statement": -0.42789818159365267
+      },
+      "large_unrelated_losses": [],
+      "pass": true
+    },
+    {
+      "after_arm": "pca64_leace",
+      "before_arm": "original",
+      "delta_macro_f1": {
+        "emotion": -0.058399876195330436,
+        "gender": 0.002777799211413634,
+        "intensity": -0.021676083198703733,
+        "speaker": 0.021392918537542993,
+        "statement": -0.42789818159365267
+      },
+      "large_unrelated_losses": [],
+      "pass": true
+    }
+  ],
+  "decision": "FAIL_RESIDUAL_DECODABILITY",
+  "next_action": "Preserve this bounded result and consolidate M4 failure/limitation analysis; no additional dimension, layer, seed or method search.",
+  "nonlinear_veto": false,
+  "pca_alone_meets_absence_screen": false,
+  "primary_arm": "pca64_leace",
+  "probe_checks": {
+    "linear": {
+      "accuracy": 0.5666666666666667,
+      "accuracy_upper_95": 0.6075581395348837,
+      "drop_pass": true,
+      "macro_f1": 0.5665462628507918,
+      "macro_f1_upper_95": 0.6066919191919192,
+      "original_competent": true,
+      "pca_only_competent": true,
+      "point_pass": false,
+      "precision_pass": false,
+      "target_f1_drop": 0.42789818159365267
+    },
+    "rbf_svm": {
+      "accuracy": 0.6694444444444444,
+      "accuracy_upper_95": 0.71875,
+      "drop_pass": true,
+      "macro_f1": 0.6694418938417734,
+      "macro_f1_upper_95": 0.7183070671027851,
+      "original_competent": true,
+      "pca_only_competent": true,
+      "point_pass": false,
+      "precision_pass": false,
+      "target_f1_drop": 0.3111099101327587
+    }
+  }
+}
