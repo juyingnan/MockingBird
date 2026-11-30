@@ -1,5 +1,13 @@
 # Status
 
+**Research closed for manuscript finalization (2026-11-30).** Five frozen
+scientific bundles, no follow-on experiments. Verification of saved actor
+resamples gives nonlinear F1 lower bounds of 0.6139 (WavLM, retrospective)
+and 0.6083 (wav2vec, prespecified); the corresponding linear bounds are
+0.5266 and 0.5142. All original decisions stand. See the [run index](RUNS.md)
+and [reproducibility/identity limits](REPRODUCE.md). The milestone-specific
+plans, deadlines and "next" entries below are historical.
+
 ## M0 — Scaffold
 
 **Complete.**

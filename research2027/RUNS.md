@@ -1,7 +1,10 @@
 # Scientific run index
 
-Raw manifests and encoder caches remain in ignored `artifacts/`. Versioned
-`results/` contains interpretable experiment outputs, not audio or embeddings.
+This is the index of the closed scientific studies. The historical handoff
+includes the previously versioned WavLM cache and manifests. The new
+wav2vec cache, weights, raw recordings and private serialized fits are local
+inputs, not part of the results release. Do not distribute the working tree
+as anonymous review material.
 
 | Experiment ID | Date (UTC) | Milestone | Code commit | Seed | State |
 |---|---|---|---|---|---|
@@ -10,6 +13,14 @@ Raw manifests and encoder caches remain in ignored `artifacts/`. Versioned
 | [m4-validity-v1-wavlm-ravdess-20260930](results/m4-validity-v1-wavlm-ravdess-20260930/summary.md) | 2026-09-30 | Bounded M4 validity repair only | `db0a29638d9e7b2def50a9acd5b5431e29c82540` | 20260930 | Complete; FAIL_RESIDUAL_DECODABILITY |
 | [das-statement-wavlm-ravdess-20261008](results/das-statement-wavlm-ravdess-20261008/summary.md) | 2026-10-09 | Exploratory post-freeze DAS validity only | `f3e4b22d36dd8f4974610b5d851059b2855f2032` | 20261008 / 20261009 | Complete; FAIL_RESIDUAL_DECODABILITY; published upstream |
 | [w2v2-statement-validity-ravdess-20261130](results/w2v2-statement-validity-ravdess-20261130/summary.md) | 2026-11-30 | Cross-encoder validity only | `026def6ea5b884cfd7af721850ae138993ee9cee` | 20260930 | Complete; primary nonlinear lower bound exceeds .55; no reliance experiment |
+
+**Final verification, not a sixth experiment:**
+[paired lower bounds](results/verification-closeout-20261130/primary_lower_bounds.csv)
+and [verification record](results/verification-closeout-20261130/verification.json).
+The five source commits, all result-tree/file hashes, and the extra record's
+own verifier commit are bound in [provenance](results/verification-closeout-20261130/provenance.json).
+Use [reproduction instructions](REPRODUCE.md), not the historical launch
+commands below, to verify these results without fitting anything.
 
 ## wav2vec 2.0 Base cross-encoder validation
 
