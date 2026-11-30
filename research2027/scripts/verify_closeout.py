@@ -128,7 +128,14 @@ def main():
         checks = [verify_result_tables(old_m3, inputs), verify_m4(old_m4, inputs), verify_validity(old_v1, inputs),
                   verify_study(das, das_inputs(Path("configs/experiments/das_statement.json")))]
         for directory, check in zip((old_m3, old_m4, old_v1, das), checks, strict=True):
-            if check != read_json(directory / "verification.json"):
+            recorded = read_json(directory / "verification.json")
+            if directory == old_m4:
+                # This field includes floating-point operator diagnostics, not only discrete predictions.
+                a, b = check.pop("maximum_recomputation_error"), recorded.pop("maximum_recomputation_error")
+                if not (0 <= a <= 1e-9 and 0 <= b <= 1e-9):
+                    raise ValueError("M4 recomputation exceeded its original numerical tolerance")
+                print(f"M4 maximum numerical error: recorded {b:.6g}, reproduced {a:.6g}; tolerance 1e-9")
+            if check != recorded:
                 raise ValueError(f"saved numeric verification differs for {directory.name}")
         if not (new / "output_sha256.json").is_file():
             raise ValueError("refusing verification without a completed replication")
@@ -149,7 +156,7 @@ def main():
     for filename, h in cfg["checkpoint_sha256"].items():
         check_file(INPUTS / "checkpoint" / filename, h)
     record = {"scope": "verification_only_no_new_scientific_fits_or_test_predictions",
-              "frozen_trees": trees, "numerical_verifiers_match_published_records": list(RUNS),
+              "frozen_trees": trees, "numerical_verifiers_pass": list(RUNS), "M4_operator_recheck_tolerance": 1e-9,
               "symmetric_bounds": {"arm": "layer 5 PCA64 + LEACE", "quantile": .025, "method": "linear",
                                    "clusters": 24, "shared_draws": 10000, "within_encoder_probes": 2,
                                    "WavLM": "post_hoc_descriptive", "wav2vec": "prespecified",
