@@ -1,0 +1,87 @@
+{
+  "M4_operator_recheck_tolerance": 1e-09,
+  "audio": {
+    "archive": "Audio_Speech_Actors_01-24.zip",
+    "archive_sha256": "5d208e01632cc3e5242106fa2af3273e6dc5239fb8143131979ac74c4aa40657",
+    "current_files_match_archive_and_historical_metadata": true,
+    "historical_cache_fingerprint": "d99979b610d68bef",
+    "historical_waveform_byte_identity": "not independently provable",
+    "historical_waveform_hashes_recorded": false,
+    "license": "CC BY-NC-SA 4.0",
+    "manifest_sha256": "530ac1a41ce16471ec1f89da1a9541480577298032402eee8b3429fb25da013e",
+    "matched_files": 1440,
+    "per_wav_sha256_csv": "977fc0d37d7c1bf958a13fd7510ee85c631f40929652cc3d69511f2abd5bfe70",
+    "release": "https://zenodo.org/records/1188976",
+    "zenodo_md5": "bc696df654c87fed845eb13823edef8a"
+  },
+  "frozen_trees": {
+    "das-statement-wavlm-ravdess-20261008": {
+      "git_blobs": 86,
+      "manifest_sha256": "f2b9f84e6436f69298ed8ac816c195792e640ca71ebc5534e49e9b89fe6eabf7",
+      "result_commit": "62b3e97a4f6178671235c7261c4df6262cb5eb42",
+      "sha256_payloads": 85
+    },
+    "m3-wavlm-ravdess-20260930": {
+      "git_blobs": 15,
+      "manifest_sha256": "7f82eac816dff29f3500a316a5d6125a8a2af90f95ac2556c85081aab00beb67",
+      "result_commit": "8160bc8733cdbf2f03792ddee8cc4a6b1089dcff",
+      "sha256_payloads": 13
+    },
+    "m4-validity-v1-wavlm-ravdess-20260930": {
+      "git_blobs": 50,
+      "manifest_sha256": "132e1391ed70b4982edfa7b1bb352c524b886052ac210566cf5661b44d75012a",
+      "result_commit": "24607d4bf5bb739546b945156f36a26b5c0d1c03",
+      "sha256_payloads": 49
+    },
+    "m4-wavlm-ravdess-20260930": {
+      "git_blobs": 126,
+      "manifest_sha256": "7d5fd5b2a3f7b09aa25a69a37de346f8ea6254c83cf9c3ae987fea4136435022",
+      "result_commit": "9d4ca4b0d95d2bad56199d0e54942d820e7f7a95",
+      "sha256_payloads": 125
+    },
+    "w2v2-statement-validity-ravdess-20261130": {
+      "git_blobs": 98,
+      "manifest_sha256": "22b0ce439ba9fc98d1d9b1bdf00db39d90d9c5dd647114374c50581339229e52",
+      "result_commit": "00d918d78066a24fd1b99d63b5d4592cddd4299d",
+      "sha256_payloads": 97
+    }
+  },
+  "numerical_verifiers_pass": [
+    "m3-wavlm-ravdess-20260930",
+    "m4-wavlm-ravdess-20260930",
+    "m4-validity-v1-wavlm-ravdess-20260930",
+    "das-statement-wavlm-ravdess-20261008",
+    "w2v2-statement-validity-ravdess-20261130"
+  ],
+  "reference": {
+    "atol": 1e-09,
+    "both_reference_tests_pass": true,
+    "evaluation_vectors": 13,
+    "implementation": "independent binary constrained SVD/pseudoinverse solution, not third-party LEACE",
+    "ranks": [
+      5,
+      4
+    ],
+    "rtol": 1e-09,
+    "seed": 42,
+    "synthetic_design": [
+      64,
+      5
+    ],
+    "test": "tests/test_w2v2_extract.py::test_leace_matches_independent_binary_constrained_solution",
+    "test_sha256": "c8e27e8955895ebcff3141a6b98d6301ca36f71a27ca932d8feeb0ad02d65576"
+  },
+  "scope": "verification_only_no_new_scientific_fits_or_test_predictions",
+  "symmetric_bounds": {
+    "WavLM": "post_hoc_descriptive",
+    "arm": "layer 5 PCA64 + LEACE",
+    "clusters": 24,
+    "method": "linear",
+    "persisted_scores_checked_against_predictions": true,
+    "quantile": 0.025,
+    "shared_draws": 10000,
+    "unchanged_decisions": true,
+    "wav2vec": "prespecified",
+    "within_encoder_probes": 2
+  }
+}

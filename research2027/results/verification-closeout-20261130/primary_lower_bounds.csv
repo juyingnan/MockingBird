@@ -1,0 +1,5 @@
+encoder,layer,arm,probe,metric,quantile,draws,lower,above_0.55,status,score_file_sha256
+WavLM,5,pca64_leace,linear,macro_f1,0.025,10000,0.5265571159557546,False,retrospective,420bc1ad77e7546fd52d226dfa432db57052b09ffd27f1dbeb3781eacc8deade
+WavLM,5,pca64_leace,rbf_svm,macro_f1,0.025,10000,0.6138859096135001,True,retrospective,420bc1ad77e7546fd52d226dfa432db57052b09ffd27f1dbeb3781eacc8deade
+wav2vec,5,pca64_leace,linear,macro_f1,0.025,10000,0.5142006246822111,False,prespecified,15f5eacb2270f24c90cf765469dc8528d284ee2d1fe459964b9c483dab423a6d
+wav2vec,5,pca64_leace,rbf_svm,macro_f1,0.025,10000,0.608328497555224,True,prespecified,15f5eacb2270f24c90cf765469dc8528d284ee2d1fe459964b9c483dab423a6d

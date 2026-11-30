@@ -1,0 +1,23 @@
+{
+  "cache_fingerprint": "9fc9594e3dcb66ee1d558a774c9a0fc393c5211112b2a5961259d0b7bba196f7",
+  "config_sha256": "84e6d2bc244d23bc488493fc1a9737210411e84d221f9ea6ff6023f921b978fe",
+  "experiment_id": "w2v2-statement-validity-ravdess-20261130",
+  "extraction_commit": "0f4e4c8f01cbcd6643c44b642620ccbe50d3211f",
+  "git_branch": "research2027/w2v2-statement-validity",
+  "git_commit": "026def6ea5b884cfd7af721850ae138993ee9cee",
+  "historical_payloads_verified": 272,
+  "packages": {
+    "joblib": "1.6.0",
+    "numpy": "2.4.6",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.17.1",
+    "threadpoolctl": "3.7.0",
+    "torch": "2.14.1",
+    "transformers": "4.57.6"
+  },
+  "protocol_commit": "659028b9a87384f6cdae1b2817e1e4b789fe2a64",
+  "reference_commit": "24607d4bf5bb739546b945156f36a26b5c0d1c03",
+  "source_tree": "ee076a7fcf5398cdb4f04b5d9318cec726338048",
+  "started_utc": "2026-11-30T20:02:16.406014+00:00"
+}

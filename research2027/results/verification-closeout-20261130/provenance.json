@@ -1,0 +1,13 @@
+{
+  "experiment_id": "verification-closeout-20261130",
+  "git_commit": "b04973a4cb033b6c3dbbb77635a5398e5f292f86",
+  "no_new_experiment": true,
+  "sources": {
+    "das-statement-wavlm-ravdess-20261008": "62b3e97a4f6178671235c7261c4df6262cb5eb42",
+    "m3-wavlm-ravdess-20260930": "8160bc8733cdbf2f03792ddee8cc4a6b1089dcff",
+    "m4-validity-v1-wavlm-ravdess-20260930": "24607d4bf5bb739546b945156f36a26b5c0d1c03",
+    "m4-wavlm-ravdess-20260930": "9d4ca4b0d95d2bad56199d0e54942d820e7f7a95",
+    "w2v2-statement-validity-ravdess-20261130": "00d918d78066a24fd1b99d63b5d4592cddd4299d"
+  },
+  "verifier_sha256": "b7b5a0f54da1414b431ff18ec7d40f3e7506d5fef0cecea91bc0f3493a234c48"
+}

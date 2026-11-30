@@ -1,0 +1,33 @@
+{
+  "run": "w2v2-statement-validity-ravdess-20261130",
+  "proposal_commit": "7f0cab0091d50438cc486b32258661160dfad293",
+  "reference_run": "m4-validity-v1-wavlm-ravdess-20260930",
+  "reference_commit": "24607d4bf5bb739546b945156f36a26b5c0d1c03",
+  "old_result_manifests": {
+    "m3-wavlm-ravdess-20260930": "7f82eac816dff29f3500a316a5d6125a8a2af90f95ac2556c85081aab00beb67",
+    "m4-wavlm-ravdess-20260930": "7d5fd5b2a3f7b09aa25a69a37de346f8ea6254c83cf9c3ae987fea4136435022",
+    "m4-validity-v1-wavlm-ravdess-20260930": "132e1391ed70b4982edfa7b1bb352c524b886052ac210566cf5661b44d75012a",
+    "das-statement-wavlm-ravdess-20261008": "f2b9f84e6436f69298ed8ac816c195792e640ca71ebc5534e49e9b89fe6eabf7"
+  },
+  "manifest_sha256": "530ac1a41ce16471ec1f89da1a9541480577298032402eee8b3429fb25da013e",
+  "roles_sha256": "1dfed7b7f4725612bbd6b3f4d75cf9f5deae4cd025aa7e516cdcb4a933c4ddf5",
+  "b_cv_sha256": "eca66d8287fc11d409fb9e60f1a9427091c169ec896d569c25e9c37fbffab26c",
+  "a_cv_sha256": "85150bc51ed523e713f4caa665d1148128567864390e094164cd9323c10c6858",
+  "bootstrap_clusters_sha256": "5535f49710e41cd430257db2994e597472ff4251a86860abc466d70ee420e74c",
+  "model_id": "facebook/wav2vec2-base",
+  "revision": "0b5b8e868dd84f03fd87d01f9c4ff0f080fecfe8",
+  "checkpoint_sha256": {
+    "pytorch_model.bin": "3249fe98bfc62fcbc26067f724716a6ec49d12c4728a2af1df659013905dff21",
+    "config.json": "4937977e24d12d1bba70cdce8709c3c04807a8e4ae8ddac4229c48c436ae99ae",
+    "preprocessor_config.json": "b225d617c025463b9e157e06afea8b90dc7078fc70b013c533328423e0486b4a"
+  },
+  "audio_release": "https://zenodo.org/records/1188976",
+  "archive": "Audio_Speech_Actors_01-24.zip",
+  "audio_archive_sha256": "5d208e01632cc3e5242106fa2af3273e6dc5239fb8143131979ac74c4aa40657",
+  "primary_state": 5,
+  "selection_states": [1,2,3,4,5,6,7,8,9,10,11,12],
+  "statement_lower_quantile": 0.025,
+  "paired_difference_quantiles": [0.025,0.975],
+  "extraction_threads": 2,
+  "smoke_n": 16
+}

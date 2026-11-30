@@ -1,5 +1,9 @@
 # MockingBird 2027 / NAACL 2027 Research Execution Plan
 
+**Historical research program, not a work queue.** The paper's research
+phase closed on 2026-11-30. [STATUS.md](STATUS.md) and [RUNS.md](RUNS.md)
+distinguish completed tests from gated or unexecuted stages.
+
 ## 0. Project Charter
 
 ### Working title

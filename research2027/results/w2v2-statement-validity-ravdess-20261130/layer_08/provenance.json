@@ -1,0 +1,91 @@
+{
+  "config": {
+    "arms": [
+      "original",
+      "leace",
+      "pca64",
+      "pca64_leace"
+    ],
+    "attributes": [
+      "emotion",
+      "speaker",
+      "statement",
+      "gender",
+      "intensity"
+    ],
+    "bootstrap": {
+      "cluster": "speaker_id",
+      "draws": 10000,
+      "quantile": 0.95,
+      "quantile_method": "linear",
+      "scope": "statement only; same cluster draws for all four arms and both probes; no refitting",
+      "seed_sequence": [
+        20260930,
+        4201
+      ]
+    },
+    "cv_sha256": "eca66d8287fc11d409fb9e60f1a9427091c169ec896d569c25e9c37fbffab26c",
+    "incremental_reference": "pca64",
+    "layer": 8,
+    "linear_probe": {
+      "c_grid": [
+        0.01,
+        0.1,
+        1.0
+      ],
+      "cv_folds": 3,
+      "max_iter": 2000,
+      "seed": 20260930,
+      "tol": 0.0001
+    },
+    "numerics": {
+      "covariance_rtol": 1e-10,
+      "invariant_tolerance": 1e-07,
+      "rank_atol": 1e-12,
+      "rank_rtol": 1e-10
+    },
+    "pca": {
+      "components": 64,
+      "svd_solver": "full",
+      "whiten": false
+    },
+    "primary_arm": "pca64_leace",
+    "rbf_probe": {
+      "c_grid": [
+        0.1,
+        1.0,
+        10.0
+      ],
+      "gamma_rule": "1 / input dimension after B-training-only StandardScaler",
+      "max_iter": 20000,
+      "probability": false,
+      "tol": 0.001
+    },
+    "roles_sha256": "1dfed7b7f4725612bbd6b3f4d75cf9f5deae4cd025aa7e516cdcb4a933c4ddf5",
+    "seed": 20260930,
+    "validity": {
+      "after_max_accuracy": 0.55,
+      "after_max_macro_f1": 0.55,
+      "before_min_macro_f1": 0.6,
+      "collateral_comparisons": [
+        [
+          "original",
+          "pca64"
+        ],
+        [
+          "pca64",
+          "pca64_leace"
+        ],
+        [
+          "original",
+          "pca64_leace"
+        ]
+      ],
+      "large_unrelated_f1_drop": 0.2,
+      "maximum_emotion_f1_drop": 0.1,
+      "maximum_large_unrelated_losses": 1,
+      "minimum_target_f1_drop": 0.1,
+      "upper_confidence_ceiling": 0.55
+    }
+  }
+}
