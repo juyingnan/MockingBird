@@ -41,7 +41,7 @@ def git(*args):
 
 
 def verify_tree(root, commit):
-    entries = git("ls-tree", "-r", "-z", f"{commit}:research2027/{root.as_posix()}").split(b"\0")
+    entries = git("ls-tree", "--full-tree", "-r", "-z", f"{commit}:research2027/{root.as_posix()}").split(b"\0")
     blobs = {}
     for entry in filter(None, entries):
         desc, name = entry.split(b"\t", 1)
