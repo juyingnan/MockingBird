@@ -1,0 +1,31 @@
+{
+  "model_count": 24,
+  "model_hashes": {
+    "leace__linear__emotion": "ee59fdcd5dafae982b061f01c5a28e7bdc3ff885aeafb1a72cd7da0ac4718e5f",
+    "leace__linear__gender": "8c1bbaa34f5f34620a14dddc20d55c8ad4ed174f2f8b0f269d18ad39fadf81fa",
+    "leace__linear__intensity": "8b8ae5ac0918d1756aba8b84e1e86bbdd8d3e0ab77399981dcf7e47f409d6f06",
+    "leace__linear__speaker": "a77184c5fa691aa32aa505429fa8e5102d4934c2a8afd97d363cf077fae886fb",
+    "leace__linear__statement": "518d92fe347722a29dc2f8339f5be5be9645b20d01a7cdaa29d8a84d2ec718ab",
+    "leace__rbf_svm__statement": "7a0cf09bea9d4bb46f2309d26128a41550616fda3c209aaf48ff39a2c235bbca",
+    "original__linear__emotion": "24d84f042c323bb3c8d2fec37c29b02c92c60b40ed46f7f5e05e799bab5e16dd",
+    "original__linear__gender": "cb13a0ee7134b2326369cc8c12984e4190d37445a6aea40850fe388abe921948",
+    "original__linear__intensity": "b9a0e6d9303c9437d13a71418bca08ceb5b8cbdc1487c4782d6b365351dfe810",
+    "original__linear__speaker": "149176d3b635c455efdbf9a4904b17a3dc19ebb1a7a73e588609524bd0b0feb4",
+    "original__linear__statement": "001d5ec95cd869797bcee58a78eeb562f46c829f885e7ebe4a3f45481b3cddd2",
+    "original__rbf_svm__statement": "8e8ef2067a15ef29a9b267455299904d0fe03ee6915e39ddec6ffb539366d5c5",
+    "pca64__linear__emotion": "b2588dacaa082a0a8bcc53d71feedacc2aa39831ec4b7b78c0c958dbde898411",
+    "pca64__linear__gender": "b09cf2be7c4b34a8c38413377c5faa1bffccac55d38344f8f86abd0967ee4f2a",
+    "pca64__linear__intensity": "c77b5678a1b27c7212aa6fbbb6fe0741eb78f79ff7b24ec303b4e16877d20ee8",
+    "pca64__linear__speaker": "53cadb907e24c6edcc4f3e0e22567825fe0a07922fcfa981118cd55113d5c4a9",
+    "pca64__linear__statement": "4baf9f8b9ae6db0a6ffae4b43fb23423dc0d89bdb093cd2a892d2c2cd916e871",
+    "pca64__rbf_svm__statement": "ca2206a0bc651a90303f95cc3a49360348d108f982b3ff35310861a28e5d4b56",
+    "pca64_leace__linear__emotion": "450984725195567164ccbcc671560407c691513a114428ed665ec5bacf5f35b5",
+    "pca64_leace__linear__gender": "6b28c8f4441b8bb6a383df529f9a67befc4f8b8671147f5bbcb4606ae39504aa",
+    "pca64_leace__linear__intensity": "cb248630b269cdac0e5a47d7781ac6ab286b29815694747b7e624bab2f0a1e9d",
+    "pca64_leace__linear__speaker": "64d575ee9d51f263ee7561fd8689bde5aa1b7a13a89f0642377fe7aedec9a3c5",
+    "pca64_leace__linear__statement": "4ec98f4fe89eb58dd9456d422effba3b04d474bbc3d0f28241660d43027b8d4c",
+    "pca64_leace__rbf_svm__statement": "ecb715219269521f0eefb25e5cb5328589d4893ff6bc57c024128cf8d79ac02a"
+  },
+  "preprocessing_hash": "5efeebc9544b9b4096fc981c56dee85b95614dfb34afc198fce37b61fe3d735d",
+  "timestamp_utc": "2026-11-30T20:02:45.539525+00:00"
+}

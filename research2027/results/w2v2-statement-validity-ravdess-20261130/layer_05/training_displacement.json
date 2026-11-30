@@ -1,0 +1,10 @@
+{
+  "leace": {
+    "A_training_rms": 4.000858501785292,
+    "rank": 1
+  },
+  "pca64_leace": {
+    "A_training_rms": 4.093021969556244,
+    "rank": 1
+  }
+}
