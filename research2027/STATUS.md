@@ -266,3 +266,10 @@ existing results; no paper edits are authorized by this execution.
 - [Compact result and reproduction commands](results/das-statement-wavlm-ravdess-20261008/summary.md).
   Stop here. This is successful readout steering without validated erasure,
   not an explanation of LEACE's failure or evidence of emotion reliance.
+
+## Cross-encoder statement validity (authorized 2026-11-30)
+
+The [execution protocol](W2V2_VALIDITY_PROTOCOL.md), pinned configuration
+and A-only metadata folds precede all wav2vec inference or fitting.
+No old result is reopened for tuning; the retained WavLM predictions
+provide a paired historical reference, not a fresh test set.
